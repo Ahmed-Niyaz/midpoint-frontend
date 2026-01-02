@@ -1,50 +1,138 @@
-# Welcome to your Expo app 👋
+# Midpoint App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A cross-platform mobile application built with Expo and React Native that helps groups of people find the optimal meeting location. The app calculates a "midpoint" between multiple locations and suggests nearby venues where the group can meet.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Authentication**: Secure user login and registration system
+- **Group Management**: Create and manage groups of people
+- **Location Sharing**: Share your current location with group members
+- **Midpoint Calculation**: Automatically calculates the geographical midpoint between all group members
+- **Venue Discovery**: Find and explore nearby venues at the calculated midpoint
+- **Interactive Maps**: View group members' locations on an interactive map
+- **Voting System**: Vote on preferred meeting venues
+- **Profile Management**: Manage your user profile and preferences
+- **Cross-Platform**: Works on iOS, Android, and Web
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+- **Framework**: React Native with Expo
+- **Navigation**: Expo Router with React Navigation
+- **Maps**: React Native Maps
+- **Language**: TypeScript
+- **Storage**: AsyncStorage for local data persistence
+- **HTTP Client**: Axios for API calls
+- **UI Components**: Expo Vector Icons, Expo Blur, Expo Linear Gradient
 
-   ```bash
-   npx expo start
-   ```
+## Getting Started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js (v18 or higher)
+- npm or yarn
+- Expo CLI: `npm install -g expo-cli`
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Installation
 
-## Get a fresh project
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd midpoint-frontend
+```
 
-When you're ready, run:
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Set up environment variables (if needed):
+```bash
+# Create .env file with your API endpoints and configuration
+```
+
+### Running the App
+
+**Development mode:**
+```bash
+npm start
+```
+
+**iOS:**
+```bash
+npm run ios
+```
+
+**Android:**
+```bash
+npm run android
+```
+
+**Web:**
+```bash
+npm run web
+```
+
+### Building for Production
+
+```bash
+# Build for iOS
+eas build --platform ios
+
+# Build for Android
+eas build --platform android
+
+# Build for Web
+npm run web
+```
+
+## Services
+
+### Authentication Service
+Handles user login, registration, and token management with AsyncStorage for persistence.
+
+### Group Service
+Manages group creation, deletion, and member management operations.
+
+### Location Service
+Tracks and manages user location sharing within groups using device GPS.
+
+### Midpoint Service
+Calculates the optimal meeting point between all group members' locations.
+
+### Voting Service
+Allows group members to vote on venues and track voting results.
+
+## Development
+
+### Linting
+
+```bash
+npm run lint
+```
+
+### Reset Project
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+This command resets the project to its initial state, useful for cleaning up during development.
 
-## Learn more
+## API Integration
 
-To learn more about developing your project with Expo, look at the following resources:
+The app communicates with a backend API using Axios. Configure your API endpoints in the [lib/api.ts](lib/api.ts) file.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Contributing
 
-## Join the community
+1. Create a feature branch: `git checkout -b feature/your-feature`
+2. Make your changes and commit: `git commit -am 'Add new feature'`
+3. Push to the branch: `git push origin feature/your-feature`
+4. Submit a pull request
 
-Join our community of developers creating universal apps.
+## License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+[Add your license information here]
+
+## Support
+
+For issues or questions, please contact [support email or link].
